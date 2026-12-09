@@ -3619,6 +3619,7 @@ materia_id,ordem,autor_codigo,autor,classe
 748433,1,2278,Ver. KEIT LIMA (PSOL),Vereador
 748433,2,2255,Ver. JOÃO ANANIAS (PT),Vereador
 748617,1,1635,Ver. DRA. SANDRA TADEU (PL),Vereador
+748617,2,2270,Ver. PASTORA SANDRA ALVES (UNIÃO),Vereador
 748792,1,2146,Ver. GILBERTO NASCIMENTO (PL),Vereador
 748794,1,2146,Ver. GILBERTO NASCIMENTO (PL),Vereador
 748841,1,2274,Ver. SARGENTO NANTES (PP),Vereador
@@ -4765,6 +4766,7 @@ materia_id,ordem,autor_codigo,autor,classe
 785416,1,2219,Ver. MARCELO MESSIAS (MDB),Vereador
 785420,1,1635,Ver. DRA. SANDRA TADEU (PL),Vereador
 785420,2,2224,Ver. SANDRA SANTANA (MDB),Vereador
+785420,3,2217,Ver. SANSÃO PEREIRA (REPUBLICANOS),Vereador
 785421,1,2159,Ver. RUTE COSTA (PL),Vereador
 785433,1,936,Ver. NABIL BONDUKI (PT),Vereador
 785466,1,1647,Ver. EDIR SALES (PSD),Vereador
@@ -5704,3 +5706,5 @@ materia_id,ordem,autor_codigo,autor,classe
 823894,1,776,Ver. ELISEU GABRIEL (PSB),Vereador
 823901,1,2278,Ver. KEIT LIMA (PSOL),Vereador
 823966,1,2229,Executivo - RICARDO NUNES,Promovente
+824944,1,2229,Executivo - RICARDO NUNES,Promovente
+825132,1,2229,Executivo - RICARDO NUNES,Promovente
