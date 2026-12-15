@@ -832,3 +832,8 @@ data,rotulo,tipo,de,para,motivo
 2026-12-10T18:30:05,PL 266/2024,envio,URB,EDUC,
 2026-12-11T12:32:54,PL 502/2026,envio,SAUDE,FIN,
 2026-12-11T12:32:55,PL 1458/2025,envio,SAUDE,FIN,
+2026-12-14T16:27:00,RSC 1/2026,envio,SUBCALÇADAS,ECON,
+2026-12-14T16:28:00,RSC 1/2026,envio,ECON,ARQUIVO,Motivo: Encerrado-ARQUIVADO.
+2026-12-14T16:37:00,PDL 78/2026,envio,EDUC,ARQUIVO,Motivo: Encerrado-RETIRADO PELO AUTOR.
+2026-12-14T18:57:00,PL 577/2025,envio,SGP21,CCJ,Motivo: Para redação final/conforme o vencido.
+2026-12-14T18:59:00,PL 1038/2025,envio,SGP21,CCJ,Motivo: Para redação final/conforme o vencido.
