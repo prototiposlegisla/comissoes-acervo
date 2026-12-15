@@ -18,13 +18,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  publicar:
+  gerar:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -42,5 +39,25 @@ jobs:
         with:
           path: site
 
+  # Em job separado: logo após o upload, a API às vezes ainda não lista o
+  # artefato ("No artifacts named github-pages were found"). A troca de job
+  # dá esse tempo; se ainda assim falhar, espera e tenta mais uma vez.
+  publicar:
+    needs: gerar
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
+    steps:
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Esperar antes de tentar de novo
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
